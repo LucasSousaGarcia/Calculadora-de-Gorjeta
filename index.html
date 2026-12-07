@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+    <div>
+        <h1>Tip Calculator</h1>
+        <legend>How much was your bill?</legend>
+        <input type="text" id="billAmt" placeholder="Bill Amount">
+        <span class="help hidden">Please fill the required field!</span>
+
+        <legend for="service">How was your service?</legend>
+        <select name="service" id="service">
+            <option disabled selected value="0">-- Choose an Option --</option>
+            <option value="0.3">30% Outstanding</option>
+            <option value="0.2">20% Good</option>
+            <option value="0.15">15% It was OK</option>
+            <option value="0.1">10% Bad</option>
+            <option value="0.05">5% Terrible</option>
+        </select>
+        <span class="help hidden">Please fill the required field!</span>
+
+        <legend>How many people are sharing the bill?</legend>
+        <input type="text" id="peopleAmt" placeholder="Number of Amount">
+        <span class="help hidden">Please fill the required field!</span>
+        
+        <div class="buttons">
+            <button id="btnCalculate">Calculate!</button>
+            <button id="btnReset">Reset!</button>
+        </div>
+        <table>
+            <tr>
+                <th>Tip Amount</th>
+                <th>Tip Person</th>
+            </tr>
+            <tr>
+                <td>$<span id="tipAmount">0</span></td>
+                <td>$<span id="tip">0</span></td>
+            </tr>
+        </table>
+
+    </div>
+    <script src="src/app.js"></script>
+</body>
+
+</html>
