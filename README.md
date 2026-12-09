@@ -2,15 +2,7 @@
 
 Esse projeto simula uma calculadora de gorjeta, onde o garçon consegue fazer o cálculo do quanto ele irá ganhar de gorjeta em um pedido, além de poder saber quanto cada pessoa irá pagar de gorjeta caso a conta seja dividida em mais de um cliente.
 
-Lembrando que essa versão <u>mostra o valor monetário em **Dólar**</u>.
-
-
-
----
-
-# Primeira versão estável do código!
-
-Essa calculadora ainda está em fase inicial, posteriormente irei adicionar novas funções que façam sentido ou outras atualizações menores que melhorem a experiência e a qualidade de vida da calculadora.
+Lembrando que essa versão <u>mostra o valor monetário em **Real**</u>.
 
 
 
