@@ -2,44 +2,44 @@
 <html>
 
 <head>
-    <title>Tip Calculator</title>
+    <title>Calculadora de Gorjeta</title>
     <link rel="stylesheet" href="src/style.css">
 </head>
 
 <body>
     <div>
-        <h1>Tip Calculator</h1>
-        <legend>How much was your bill?</legend>
-        <input type="text" id="billAmt" placeholder="Bill Amount">
-        <span class="help hidden">Please fill the required field!</span>
+        <h1>Calculadora de Gorjeta</h1>
+        <legend>Quanto foi sua conta?</legend>
+        <input type="text" id="billAmt" placeholder="Valor da Conta">
+        <span class="help hidden">Por favor, preencha o campo obrigatório!</span>
 
-        <legend for="service">How was your service?</legend>
+        <legend for="service">Como foi seu serviço?</legend>
         <select name="service" id="service">
-            <option disabled selected value="0">-- Choose an Option --</option>
-            <option value="0.3">30% Outstanding</option>
-            <option value="0.2">20% Good</option>
-            <option value="0.15">15% It was OK</option>
-            <option value="0.1">10% Bad</option>
-            <option value="0.05">5% Terrible</option>
+            <option disabled selected value="0">-- Escolha uma Opção --</option>
+            <option value="0.3">30% Excelente</option>
+            <option value="0.2">20% Bom</option>
+            <option value="0.15">15% Regular</option>
+            <option value="0.1">10% Ruim</option>
+            <option value="0.05">5% Péssimo</option>
         </select>
-        <span class="help hidden">Please fill the required field!</span>
+        <span class="help hidden">Por favor, preencha o campo obrigatório!</span>
 
-        <legend>How many people are sharing the bill?</legend>
-        <input type="text" id="peopleAmt" placeholder="Number of Amount">
-        <span class="help hidden">Please fill the required field!</span>
-        
+        <legend>Quantas pessoas estão dividindo a conta?</legend>
+        <input type="text" id="peopleAmt" placeholder="Número de Pessoas">
+        <span class="help hidden">Por favor, preencha o campo obrigatório!</span>
+
         <div class="buttons">
-            <button id="btnCalculate">Calculate!</button>
-            <button id="btnReset">Reset!</button>
+            <button id="btnCalculate">Calcular!</button>
+            <button id="btnReset">Redefinir!</button>
         </div>
         <table>
             <tr>
-                <th>Tip Amount</th>
-                <th>Tip Person</th>
+                <th>Valor da Gorjeta</th>
+                <th>Gorjeta por Pessoa</th>
             </tr>
             <tr>
-                <td>$<span id="tipAmount">0</span></td>
-                <td>$<span id="tip">0</span></td>
+                <td><span id="tipAmount">R$ 0,00</span></td>
+                <td><span id="tip">R$ 0,00</span></td>
             </tr>
         </table>
 

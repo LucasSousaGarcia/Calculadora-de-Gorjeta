@@ -35,11 +35,19 @@ function tipCalculator() {
         return;
     }
     // Calculo
-    let tipTotal = billAmt.value * service.value;
-    let tip = tipTotal / peopleAmt.value;
+    const currencyFormatter = new Intl.NumberFormat("pt-BR", {
+        style: "currency",
+        currency: "BRL"
+    });
+    const billValue = Number(
+        billAmt.value.trim().replace("R$", "").replace(/\./g, "").replace(",", ".")
+    );
+    const peopleValue = Number(peopleAmt.value);
+    let tipTotal = billValue * service.value;
+    let tip = tipTotal / peopleValue;
 
-    document.getElementById("tipAmount").innerHTML = tipTotal.toFixed(2);
-    document.getElementById("tip").innerHTML = tip.toFixed(2);
+    document.getElementById("tipAmount").textContent = currencyFormatter.format(tipTotal);
+    document.getElementById("tip").textContent = currencyFormatter.format(tip);
 }
 
 function reset() {
@@ -49,6 +57,6 @@ function reset() {
     document.getElementById("billAmt").value = "";
     document.getElementById("service").value = "0";
     document.getElementById("peopleAmt").value = "";
-    document.getElementById("tipAmount").innerHTML = "0";
-    document.getElementById("tip").innerHTML = "0";
+    document.getElementById("tipAmount").textContent = "R$ 0,00";
+    document.getElementById("tip").textContent = "R$ 0,00";
 }
